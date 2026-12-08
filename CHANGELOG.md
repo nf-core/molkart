@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - [PR #130](https://github.com/nf-core/molkart/pull/130) - support for new Molecular Cartography spot table format (keep first 4 columns only)
+- [PR #147](https://github.com/nf-core/molkart/pull/147) - Removed `--entrypoint ""` from the Docker profile, because the MultiQC 1.35 container needs its entrypoint to find `multiqc` (@FloWuenne)
 
 ## v1.2.0
 
