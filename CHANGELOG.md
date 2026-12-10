@@ -3,7 +3,7 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## v1.3.0dev - [date]
+## v1.3.0dev - [unreleased<!-- TODO nf-core: replace with date on release -->]
 
 ### Added
 
@@ -11,10 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - [PR #132](https://github.com/nf-core/molkart/pull/132) - Template update (@kbestak)
 - [PR #136](https://github.com/nf-core/molkart/pull/136) - Template update (@kbestak)
+- [PR #147](https://github.com/nf-core/molkart/pull/147) - Template update to nf-core/tools 4.2.2, the minimum Nextflow version is now 25.10.4 (@FloWuenne, @Skitionek)
 
 ### Fixed
 
 - [PR #130](https://github.com/nf-core/molkart/pull/130) - support for new Molecular Cartography spot table format (keep first 4 columns only)
+- [PR #147](https://github.com/nf-core/molkart/pull/147) - Removed `--entrypoint ""` from the Docker profile, because the MultiQC 1.35 container needs its entrypoint to find `multiqc` (@FloWuenne)
 
 ## v1.2.0
 
